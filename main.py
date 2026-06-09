@@ -49,7 +49,7 @@ university_map = {
     "Mess Halls": {
         "Faculty of Basic Sciences": 2,
         "Hostel 11": 3
-    }
+    }  
 }
 
 print("========== GIKI NAVIGATOR ==========")
@@ -61,6 +61,7 @@ for i, loc in enumerate(locations, start=1):
     print(f"{i:>2}. {loc}")
 
 print()
+
 
 
 def get_location_number(prompt):
@@ -147,4 +148,7 @@ if path:
     print(f"⏱️ Total Travel Time: {total_time} minutes")
 else:
     print("❌ No path found.")
+
+
+    
     
